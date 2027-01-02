@@ -8,7 +8,7 @@ describe('ProductListComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ProductListComponent]
+      imports: [ProductListComponent]
     })
     .compileComponents();
 

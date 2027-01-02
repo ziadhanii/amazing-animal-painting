@@ -8,7 +8,7 @@ describe('CartViewComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [CartViewComponent]
+      imports: [CartViewComponent]
     })
     .compileComponents();
 

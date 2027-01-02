@@ -15,14 +15,16 @@
   </div>
 
   <div class="product-grid">
-    <div *ngFor="let product of filterProducts" class="product-item">
-      <mat-card class="product-card" (click)="addToCart(product)">
-        <img mat-card-image src="assets/images/{{product.image_url}}">
-        <mat-card-content>
-          <mat-card-title>{{product.name}}</mat-card-title>
-          <mat-card-subtitle>{{product.price | currency:'USD'}}</mat-card-subtitle>
-        </mat-card-content>
-      </mat-card>
-    </div>
+    @for (product of visibleProducts(); track product.id) {
+      <div class="product-item">
+        <mat-card class="product-card" (click)="addToCart(product)">
+          <img mat-card-image src="assets/images/{{ product.image_url }}">
+          <mat-card-content>
+            <mat-card-title>{{ product.name }}</mat-card-title>
+            <mat-card-subtitle>{{ product.price | currency: 'USD' }}</mat-card-subtitle>
+          </mat-card-content>
+        </mat-card>
+      </div>
+    }
   </div>
 </div>
