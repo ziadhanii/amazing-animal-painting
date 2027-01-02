@@ -1,18 +1,16 @@
-import { Injectable } from '@angular/core';
-import { environment } from '../../environments/environment';
 import { HttpClient } from '@angular/common/http';
+import { Injectable, inject } from '@angular/core';
 import { Observable } from 'rxjs';
+import { environment } from '../../environments/environment';
 import { Product } from '../models/product';
 
 @Injectable({
-  providedIn: 'root'
+  providedIn: 'root',
 })
 export class CartService {
-  private apiCartUrl = environment.apiUrl + '/cart';
-  private apiCheckOutUrl = environment.apiUrl + '/checkout';
-
-  constructor(private http: HttpClient) { }
-
+  private readonly http = inject(HttpClient);
+  private readonly apiCartUrl = `${environment.apiUrl}/cart`;
+  private readonly apiCheckOutUrl = `${environment.apiUrl}/checkout`;
 
   addToCart(product: Product): Observable<Product> {
     return this.http.post<Product>(this.apiCartUrl, product);
@@ -29,5 +27,4 @@ export class CartService {
   checkout(products: Product[]): Observable<void> {
     return this.http.post<void>(this.apiCheckOutUrl, products);
   }
-
 }

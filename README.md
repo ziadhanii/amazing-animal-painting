@@ -1,13 +1,12 @@
 # Amazing Animal Painting
 
-An e-commerce storefront web application for browsing and purchasing animal paintings, built with Angular 18 and Angular Material.
+An e-commerce storefront web application for browsing and purchasing animal paintings, built with Angular 22 and Angular Material.
 
 ## Technologies Used
 
-- **Angular 18** (`@angular/core`, `@angular/router`, `@angular/forms`, `@angular/animations`)
-- **TypeScript** (~5.5)
-- **Angular Material** & **Angular CDK** (`@angular/material`, `@angular/cdk`)
-- **ngx-layout** (`@ngbracket/ngx-layout`)
+- **Angular 22** (`@angular/core`, `@angular/router`, `@angular/forms`, `@angular/animations`)
+- **TypeScript** (~6.0.3)
+- **Angular Material** & **Angular CDK** (`@angular/material` ^22.3.6, `@angular/cdk` ^22.3.6)
 - **RxJS** (~7.8)
 - **Karma** & **Jasmine** (unit testing)
 
